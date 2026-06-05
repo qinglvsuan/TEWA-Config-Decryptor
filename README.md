@@ -27,6 +27,7 @@ pip install pycryptodomex
 获取 `db_user_cfg.xml` 教程：https://www.right.com.cn/forum/thread-8265662-1-1.html （密码不必像链接内教程一样前面加telecomadmin）
 
 将该文件与解密脚本 `tewa_decrypt.py` 放在同一个目录下。
+获取脚本：https://github.com/qinglvsuan/TEWA-Config-Decryptor/releases
 你的文件夹结构应该类似如下：
 ```text
 某文件夹/
