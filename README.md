@@ -1,6 +1,6 @@
 > **本工具基于 Vibe Coding 辅助创作完成**
 
-# TEWA 光猫配置文件解密工具 (仅测试了TEWA-1102G)
+# TEWA 光猫配置文件解密工具 (仅测试了电信TEWA-1102G)
 
 一个用于解密中国电信天翼网关 TEWA 系列光猫（如 TEWA-1102G）`db_user_cfg.xml` 配置文件的 Python 脚本。
 
